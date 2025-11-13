@@ -1,4 +1,3 @@
-
 # Volumio personal radio plugin
 Korean Radio Stations(KBS, MBC, SBS) and Linn Radio plugin for Volumio.
 
@@ -19,6 +18,37 @@ Korean Radio Stations(KBS, MBC, SBS) and Linn Radio plugin for Volumio.
 ### version 1.1.2
 * fix tick sound when you hear SBS,MBC radio station
 * add access protocol selection for SBS, MBC station
+
+# How to Add This Plugin to Volumio
+
+1. **Access Your Volumio Device**
+   - Use SSH to connect to your Volumio device. If SSH is not enabled, you can enable it by creating an empty file named `ssh` in the boot partition of your Volumio SD card.
+
+2. **Navigate to the Plugins Directory**
+   ```bash
+   cd /data/plugins/music_service
+   ```
+
+3. **Clone the Repository**
+   ```bash
+   git clone https://github.com/rightway-p/volumio-personal-radio-plugin.git personal_radio
+   ```
+
+4. **Install Dependencies**
+   ```bash
+   cd personal_radio
+   npm install --production
+   ```
+
+5. **Restart Volumio**
+   ```bash
+   sudo systemctl restart volumio
+   ```
+
+6. **Enable the Plugin**
+   - Go to the Volumio web interface.
+   - Navigate to `Plugins` > `Installed Plugins`.
+   - Find `Personal Radio` and click `Enable`.
 
 # Support
 If you like this Volumio plugin please support me and enjoy this radio plugin on Volumio. It's a just a cup of coffee.
